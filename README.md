@@ -1,0 +1,1 @@
+Employee Management System is a desktop application built using Core Java, Swing, AWT, JDBC, and MySQL to efficiently manage employee records through an interactive GUI with real-time database integration.
